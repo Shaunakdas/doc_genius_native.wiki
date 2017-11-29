@@ -49,3 +49,8 @@ allprojects {
 compile "com.facebook.react:react-native:0.50.4" // From node_modules.
 ```
 * Do Gradle sync now.
+### Configuring permissions
+
+### Configure React Native Dev Overlay in Root Activity : [Steps](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#3-configure-permissions-for-development-error-overlay)
+* Add value to a variable just inside class
+`` public int OVERLAY_PERMISSION_REQ_CODE =1;``
