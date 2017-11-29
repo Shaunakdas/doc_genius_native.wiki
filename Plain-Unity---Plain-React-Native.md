@@ -28,3 +28,19 @@ npm install -g react-native-cli
 
 ### Adding React Native to Unity project
 * Create ``android`` folder inside RNApp folder. Copy contents of unity exported folder into android folder inside RNApp folder.
+
+### Configure Maven
+* Start off this with this [link](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#configuring-maven). Dont do Gradle sync yet!
+* Add following to allprojects block
+```
+maven {
+  // All of React Native (JS, Android binaries) is installed from npm
+  url "$rootDir/../node_modules/react-native/android"
+}
+mavenCentral()
+```
+* Add following to dependencies block (based on on your react native version)
+```
+compile "com.facebook.react:react-native:0.50.4" // From node_modules.
+```
+* Do Gradle sync now.
