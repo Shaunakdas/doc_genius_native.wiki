@@ -10,6 +10,7 @@ npm install -g react-native-cli
 ### Integration with Existing Apps
 * [Prerequisites](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#prerequisites)
 * [Peer Dependency Issue](https://github.com/yarnpkg/yarn/issues/1503#issuecomment-285732312): You must install peer dependencies yourself
+* [.gitignore](https://github.com/facebook/react-native/blob/master/local-cli/templates/HelloWorld/_gitignore) for git commits
 
 ### Unity Exported android folder
 * [Exporting from Unity for Android build](https://docs.unity3d.com/Manual/android-BuildProcess.html)
@@ -26,4 +27,4 @@ npm install -g react-native-cli
 1. [.gitignore](https://gist.github.com/iainconnor/8605514) for android folder
 
 ### Adding React Native to Unity project
-* 
+* Create ``android`` folder inside RNApp folder. Copy contents of unity exported folder into android folder inside RNApp folder.
