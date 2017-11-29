@@ -17,3 +17,7 @@ When asked for type of eject, select the plain react native project.
 ## Importing Unity Project
 * Remove everything from RN project android folder(keep the 2 files mentioned above as backup). Copy Unity project contents into android folder
 * Check MyReactActivity to check for app name in ``mReactRootView.startReactApplication(mReactInstanceManager, "<app_name>", null);``
+
+## Running App
+* Using this [link](https://github.com/Shaunakdas/doc_genius_native/wiki/Plain-Unity---Plain-React-Native#running-app)
+* Run ``react-native link``. Add ``settings.gradle`` and ``MainApplication.java`` at the position needed by this command
