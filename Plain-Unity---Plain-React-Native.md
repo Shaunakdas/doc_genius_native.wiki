@@ -23,4 +23,7 @@ npm install -g react-native-cli
 }
 ```
 * Git Commit
-* [.gitignore](https://gist.github.com/iainconnor/8605514) for android folder
+1. [.gitignore](https://gist.github.com/iainconnor/8605514) for android folder
+
+### Adding React Native to Unity project
+* 
