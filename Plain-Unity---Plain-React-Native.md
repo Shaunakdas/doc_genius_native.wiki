@@ -49,8 +49,21 @@ allprojects {
 compile "com.facebook.react:react-native:0.50.4" // From node_modules.
 ```
 * Do Gradle sync now.
-### Configuring permissions
+### Configuring permissions in Android Manifest file: [Link](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#configuring-permissions)
 
-### Configure React Native Dev Overlay in Root Activity : [Steps](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#3-configure-permissions-for-development-error-overlay)
+### Code Integrations: [Link](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#code-integration)
+####Configure React Native Dev Overlay in Root Activity : [Steps](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#3-configure-permissions-for-development-error-overlay)
 * Add value to a variable just inside class
 `` public int OVERLAY_PERMISSION_REQ_CODE =1;``
+
+### Test Integration: [Link](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#test-your-integration)
+
+#### Running App
+* Change permission on gradlew
+```
+chmod 755 android/gradlew
+```
+* Start running with this command 
+```
+react-native run-android --appFolder /Users/shaunakdas2020/../UnityIntegrateApp/android
+```
