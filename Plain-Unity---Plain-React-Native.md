@@ -14,12 +14,15 @@ npm install -g react-native-cli
 ### Unity Reference to Native Activity methods
 * Add reference to Android Activity using following methods
 ```
-AndroidJavaClass activityClass;
-AndroidJavaObject activity, packageManager;
-AndroidJavaObject launch;
-activityClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-activity = activityClass.GetStatic<AndroidJavaObject>("currentActivity");
-activity.Call("Call");
+EventDelegate.Add (gameObject.GetComponent<UIButton> ().onClick, StartPackage );
+void StartPackage(){ 
+  AndroidJavaClass activityClass;
+  AndroidJavaObject activity, packageManager;
+  AndroidJavaObject launch;
+  activityClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
+  activity = activityClass.GetStatic<AndroidJavaObject>("currentActivity");
+  activity.Call("Call");
+}
 ```
 ### Unity Exported android folder
 * [Exporting from Unity for Android build](https://docs.unity3d.com/Manual/android-BuildProcess.html)
