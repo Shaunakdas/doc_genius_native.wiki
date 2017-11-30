@@ -11,7 +11,16 @@ npm install -g react-native-cli
 * [Prerequisites](https://facebook.github.io/react-native/docs/integration-with-existing-apps.html#prerequisites)
 * [Peer Dependency Issue](https://github.com/yarnpkg/yarn/issues/1503#issuecomment-285732312): You must install peer dependencies yourself
 * [.gitignore](https://github.com/facebook/react-native/blob/master/local-cli/templates/HelloWorld/_gitignore) for git commits
-
+### Unity Reference to Native Activity methods
+* Add reference to Android Activity using following methods
+```
+AndroidJavaClass activityClass;
+AndroidJavaObject activity, packageManager;
+AndroidJavaObject launch;
+activityClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
+activity = activityClass.GetStatic<AndroidJavaObject>("currentActivity");
+activity.Call("Call");
+```
 ### Unity Exported android folder
 * [Exporting from Unity for Android build](https://docs.unity3d.com/Manual/android-BuildProcess.html)
 1. Add package name
