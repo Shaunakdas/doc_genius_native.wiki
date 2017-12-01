@@ -66,7 +66,7 @@ android {
 ```
 
 
-## Add to Manifest.xml
+## Add to Manifest.xml(Remove Launcher block from UnityPlayerActivity)
 ```
 <activity android:name="com.facebook.react.devsupport.DevSettingsActivity" />
 <activity 
@@ -311,7 +311,7 @@ public class UnityPlayerActivity extends Activity
     public void Call()
     {
         // Creating an intent with the current activity and the activity we wish to start
-        Intent myIntent = new Intent(this,MyReactActivity.class);
+        Intent myIntent = new Intent(this,MainActivity.class);
         startActivity(myIntent);
     }
     @Override
