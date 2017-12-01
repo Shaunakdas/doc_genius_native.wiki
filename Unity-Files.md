@@ -68,18 +68,21 @@ android {
 
 ## Add to Manifest.xml(Remove Launcher block from UnityPlayerActivity)
 ```
-<activity android:name="com.facebook.react.devsupport.DevSettingsActivity" />
-<activity 
-    android:name=".MainActivity"
-    android:label="@string/app_name"
-    android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
-    android:windowSoftInputMode="adjustResize">
-  <intent-filter>
-    <action android:name="android.intent.action.MAIN" />
-    <category android:name="android.intent.category.LAUNCHER" />
-    <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
-  </intent-filter>
-</activity>
+<application
+  android:name=".MainApplication">
+  <activity android:name="com.facebook.react.devsupport.DevSettingsActivity" />
+  <activity 
+      android:name=".MainActivity"
+      android:label="@string/app_name"
+      android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+      android:windowSoftInputMode="adjustResize">
+    <intent-filter>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LAUNCHER" />
+      <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+    </intent-filter>
+  </activity>
+</application>
 ```
 
 ## Dont need:  ``MyReactActivity`` by adding an activity
