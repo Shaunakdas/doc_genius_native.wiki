@@ -69,9 +69,20 @@ android {
 ## Add to Manifest.xml
 ```
 <activity android:name="com.facebook.react.devsupport.DevSettingsActivity" />
+<activity 
+    android:name=".MainActivity"
+    android:label="@string/app_name"
+    android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+    android:windowSoftInputMode="adjustResize">
+  <intent-filter>
+    <action android:name="android.intent.action.MAIN" />
+    <category android:name="android.intent.category.LAUNCHER" />
+    <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+  </intent-filter>
+</activity>
 ```
 
-## Add ``MyReactActivity`` by adding an activity
+## Dont need:  ``MyReactActivity`` by adding an activity
 ### MyReactActivity.java
 ```
 package line.ngui.trial;
@@ -159,7 +170,24 @@ public class MyReactActivity extends Activity implements DefaultHardwareBackBtnH
 }
 
 ```
+## MainActivity
+```
+package com.math.genius;
+import com.facebook.react.ReactActivity;
 
+public class MainActivity extends ReactActivity {
+
+    /**
+     * Returns the name of the main component registered from JavaScript.
+     * This is used to schedule rendering of the component.
+     */
+    @Override
+    protected String getMainComponentName() {
+        return "connecpath";
+    }
+}
+
+```
 ## UnityPlayerActivity
 
 ```
