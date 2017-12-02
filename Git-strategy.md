@@ -5,6 +5,7 @@
 * **integrated**: [Changes to the whole app] everything finally comes here.
 * **test_<branch>**: [Changes to the whole app] test script for each branch, checked out from that branch. 
 * **backup_<branch>**: [Changes to the whole app] test script for each branch, checked out from that branch. 
+
 ## Branch Extensions
 ### ``expo``
 #### ``expo_app`` 
@@ -16,5 +17,15 @@
 * Parent Branch: ``expo_app``
 
 ### ``ejected``
-* Parent Branch: ``expo``
-#### ``ejected_``
+* checked out from ``expo``, rebased with ``expo`` and merged into itself.
+#### ``ejected_app``
+* Impacting primarily ``android``,``package.json``,``expo/pages``, ``expo/constants`` and ``expo/components``
+* Parent Branch: ``ejected``
+#### ``ejected_<page>``
+* Impacting primarily ``android``,``package.json``,``expo/pages``, ``expo/constants`` and ``expo/components``
+* Changes to ejected branch page by page basis.
+* Parent Branch: ``ejected_app``
+
+### ``unity_android``
+* checked out from ``ejected``,rebased with ``ejected`` and merged into itself.
+* 
