@@ -3,7 +3,15 @@
 * **ejected**: [Changes to ``expo`` and ``android`` folder] extension of **expo** branch which will include RN libraries which require ``react-native link``.
 * **unity_android**: [Changes to ``android`` folder only] will contain changes to the exported folder of unity.
 * **integrated**: [Changes to the whole app] everything finally comes here.
+* **test_<branch>**: [Changes to the whole app] test script for each branch, checked out from that branch. 
 
 ## Branch Extensions
 ### ``expo``
-#### ``expo_<page>``: Changes to expo branch page by page basis.
+#### ``expo_app`` 
+* Impacting primarily ``expo/App.js`` and small changes to ``expo/pages``, ``expo/constants`` and ``expo/components``
+* Frequently rebased with ``expo``
+#### ``expo_<page>``
+* Impacting primarily ``expo/pages``, ``expo/constants`` and ``expo/components``
+* Changes to expo branch page by page basis.
+* Frequently rebased with ``expo_app``
+#### ``expo_style``
