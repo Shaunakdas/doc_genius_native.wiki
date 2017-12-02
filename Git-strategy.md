@@ -3,8 +3,8 @@
 * **ejected**: [Changes to ``expo`` and ``android`` folder] extension of **expo** branch which will include RN libraries which require ``react-native link``.
 * **unity_android**: [Changes to ``android`` folder only] will contain changes to the exported folder of unity.
 * **integrated**: [Changes to the whole app] everything finally comes here.
-* **test_<branch>**: [Changes to the whole app] test script for each branch, checked out from that branch. 
-* **backup_<branch>**: [Changes to the whole app] test script for each branch, checked out from that branch. 
+* **test_^branch^**: [Changes to the whole app] test script for each branch, checked out from that branch. 
+* **backup_^branch^**: [Changes to the whole app] test script for each branch, checked out from that branch. 
 
 ## Branch Extensions
 ### ``expo``
@@ -27,5 +27,7 @@
 * Parent Branch: ``ejected_app``
 
 ### ``unity_android``
-* checked out from ``ejected``,rebased with ``ejected`` and merged into itself.
+* checked out from ``ejected``, rebased with ``ejected`` and merged into itself.
+* For every new version of unity project, the exported folder is modified with latest Data.
+* Impacting ``android/src/main/assets/bin/Data`` folder only. 
 * 
