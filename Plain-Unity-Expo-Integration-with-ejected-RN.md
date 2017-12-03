@@ -8,7 +8,16 @@ yarn global add react-native-cli
 npm run eject
 ```
 When asked for type of eject, select the plain react native project.
-* You will ``index.android.js``,``index.ios.js``,``android/``,``ios/`` added to your project.
+* You will add following to your project.
+```
+.buckconfig
+.expo/
+.gitattributes
+android/
+index.ios.js
+index.js
+ios/
+```
 ## First successful run after eject.
 * Import inside Android Studio the android folder. Gradle will ad some files of its own.
 * Run the project using ``react-native run-android``
