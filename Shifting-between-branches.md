@@ -1,6 +1,7 @@
 ## `expo` to `integrated`
 ### Copying contents
 * copy `/pure` folder contents to `../pure_backup`
+* copy `db.json` and App.js to `../other_backup`
 * shift to integrated branch
 ```
 git checkout integrated
@@ -14,7 +15,8 @@ git checkout -b integrated_sync_15Dec
 cd .. && diff -rq genius_app/pure pure_backup
 ```
 > Ignore differences related `App.js` and `App.test.js`
-* Delete everything from `/pure` except `App.js` and `App.test.js` and copy from `../pure_backup` folder
+* Delete everything from `/pure` except `App.js` and `App.test.js` and copy from `../pure_backup` folder into /pure
+* Delete `App.js` & `db.json` and copy from `../other_backup` folder into `/pure`
 * Comment all expo related code
 ```
 //pure/common/constants
