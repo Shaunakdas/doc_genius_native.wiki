@@ -57,3 +57,4 @@ git branch
 //For each expo_* branches run the following command
 git branch -D expo_*
 ```
+* Delete all these branches from remote 
