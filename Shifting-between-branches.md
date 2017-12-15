@@ -1,4 +1,5 @@
 ## `expo` to `integrated`
+### Copying contents
 * copy `/pure` folder contents to `../pure_backup`
 * shift to integrated branch
 ```
@@ -18,7 +19,10 @@ cd .. && diff -rq genius_app/pure pure_backup
 ```
 //pure/common/constants
 export const ENVIRONMENT = 'integrated';
+//Comment following line in pure/newpages/SplashPage.js
+import { Font, Asset } from 'expo';
 ```
+### Installing and starting android build
 * Install npm packages
 ```
 npm install
@@ -34,4 +38,22 @@ npm start
 * Create the build from another tab
 ```
 react-native run-android --appFolder /Users/shaunakdas2020/Documents/workspace/react_native_projects/genius_app/android/
+```
+
+### Delete expo_* branches
+* Merging latest code into expo branch
+```
+git checkout expo
+git pull origin expo
+// Pull from latest expo branch
+git pull origin expo_*
+git status
+git push origin expo
+```
+* Deleting useless branches
+```
+//This command is needed to list all useless branches. Look out for expo_*
+git branch
+//For each expo_* branches run the following command
+git branch -D expo_*
 ```
