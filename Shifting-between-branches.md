@@ -13,4 +13,16 @@ git checkout -b integrated_sync_15Dec
 cd .. && diff -rq genius_app/pure pure_backup
 ```
 > Ignore differences related `App.js` and `App.test.js`
-* Delete everything from `/pure` and copy from `../pure_backup` folder
+* Delete everything from `/pure` except `App.js` and `App.test.js` and copy from `../pure_backup` folder
+* Install npm packages
+```
+npm install
+```
+* Start js server
+```
+npm start
+```
+* Create the build 
+```
+react-native run-android --appFolder /Users/shaunakdas2020/Documents/workspace/react_native_projects/genius_app/android/
+```
