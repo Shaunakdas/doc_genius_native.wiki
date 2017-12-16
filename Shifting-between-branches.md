@@ -119,3 +119,13 @@ git branch
 git branch -D integrated_*
 ```
 * Delete all these branches from remote 
+
+## Post Install db.json server
+* Start mock json server
+```
+json-server --watch db.json
+```
+* Start ngrok tunnel
+```
+~/Downloads/./nrok http 3000
+```
