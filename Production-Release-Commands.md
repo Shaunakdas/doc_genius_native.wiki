@@ -1,6 +1,10 @@
 *  Environment Variables
 ```
-
+//pure/common/constants.js
+// Options: 'expo' and 'integrated'
+export const ENVIRONMENT = 'integrated';
+// Options: 'MOCK','DEV','TEST','STAGE','PROD'
+export const SERVER = 'STAGE';
 ```
 * Creating Production apk
 ```
