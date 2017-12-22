@@ -4,6 +4,11 @@
 * [Unity](https://github.com/Shaunakdas/UnityMathWorkingRules)
 * [App](https://github.com/Shaunakdas/doc_genius_native)
 
+# Approaches
+* [Adding screenplay without unity script change]()
+* [Adding screenplay with unity script change]()
+* [Editing screenplay without unity script change]()
+* [Editing screenplay with unity script change]()
 ***
 ***
 
