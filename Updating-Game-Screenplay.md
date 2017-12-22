@@ -43,6 +43,7 @@
 * [Screenplay] has a separate branch with master and screenplay_new : `edit_unity_new_DDMmm_serial`
 ### Unity Changes:
 * [Unity] has a separate branch with master and changes: `<stream_name>_DDMmm_serial`
+* Export android folder inside `<stream_name>_DDMmm_serial` folder. 
 ### Testing changes
 * Check in Unity Editor, new working rule should be working.
 ### Excel Changes
@@ -68,17 +69,19 @@
 ```
 ### Testing changes
 * Check in app, new working rule should be visible
+### App Changes
+* In new branch `integrated_<stream_name>_DDMmm_serial`, Copy data folder contents from `<stream_name>_DDMmm_serial` folder
 ### Merging back to original branch
 * Merge `edit_unity_new_DDMmm_serial` back to [Screenplay] and delete the branch
 * Merge `seed_add_WR_DDMmm_serial` back to [Backend] and delete the branch
 * Merge `<stream_name>_DDMmm_serial` back to [Unity] and delete the branch
+* Merge `integrated_<stream_name>_DDMmm_serial` back to [App] and delete the branch
 # Editing Screenplay
 ## Without Unity script change
 ### Screenplay Changes:
 * [Screenplay] has a separate branch with master and screenplay_new : `edit_unity_edit_DDMmm_serial`
 ### Unity Changes:
 * [Unity] has a separate branch with master and changes: `<stream_name>_DDMmm_serial`
-* Export android folder inside `<stream_name>_DDMmm_serial` folder. 
 ### Testing changes
 * Check in Unity Editor, the new working rule should be working.
 ### Excel Changes
@@ -86,8 +89,6 @@
 * In a separate branch of [Backend] `seed_edit_WR_DDMmm_serial`, Copying excel to db folder
 ### Prod Db Changes
 * [TODO] Editing Working Rule through API (params: question_type, question_text)
-### App Changes
-* In new branch `integrated_<stream_name>_DDMmm_serial`, Copy data folder contents from `<stream_name>_DDMmm_serial` folder
 ### Testing changes
 * Check in app, edited working rule should be visible
 ### Merging back to original branch
