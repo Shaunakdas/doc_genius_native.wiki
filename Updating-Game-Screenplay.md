@@ -37,6 +37,10 @@
 * Merge `same_unity_new_DDMmm_serial` back to [Screenplay] and delete the branch
 * Merge `seed_add_WR_DDMmm_serial` back to [Backend] and delete the branch
 
+***
+***
+
+
 ## With Unity Script change
 
 ### Screenplay Changes:
@@ -76,14 +80,15 @@
 * Merge `seed_add_WR_DDMmm_serial` back to [Backend] and delete the branch
 * Merge `<stream_name>_DDMmm_serial` back to [Unity] and delete the branch
 * Merge `integrated_<stream_name>_DDMmm_serial` back to [App] and delete the branch
+
+***
+***
+
 # Editing Screenplay
 ## Without Unity script change
-### Screenplay Changes:
-* [Screenplay] has a separate branch with master and screenplay_new : `edit_unity_edit_DDMmm_serial`
-### Unity Changes:
-* [Unity] has a separate branch with master and changes: `<stream_name>_DDMmm_serial`
-### Testing changes
-* Check in Unity Editor, the new working rule should be working.
+### Prerequisites:
+* screenplay_new runs successfully in Unity Editor with correct score
+* [Screenplay] has a separate branch with master and screenplay_new : `same_unity_new_DDMmm_serial`
 ### Excel Changes
 * Editing a row in Excel with adding `.[+1]` at the end of the name
 * In a separate branch of [Backend] `seed_edit_WR_DDMmm_serial`, Copying excel to db folder
@@ -94,6 +99,12 @@
 ### Merging back to original branch
 * Merge `same_unity_edit_DDMmm_serial` back to [Screenplay] and delete the branch
 * Merge `seed_edit_WR_DDMmm_serial` back to [Backend] and delete the branch
+
+
+***
+***
+
+
 ## With Unity Script change
 ### Screenplay Changes:
 * [Screenplay] has a separate branch with master and screenplay_new : `edit_unity_edit_DDMmm_serial`
@@ -118,3 +129,4 @@
 [Screenplay]: <https://github.com/Shaunakdas/web_ui_math>
 [Unity]: <https://github.com/Shaunakdas/UnityMathWorkingRules>
 [App]: <https://github.com/Shaunakdas/doc_genius_native>
+***
