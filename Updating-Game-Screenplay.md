@@ -6,6 +6,9 @@
 
 # Adding Screenplay
 ## Without Unity script change
+### Prerequisites:
+* Screenplay runs successfully in Unity Editor with correct score
+* Screenplay has a separate branch 
 
 ## With Unity Script change
 # Editing Screenplay
