@@ -118,11 +118,16 @@
 ### Prod Db Changes
 * [TODO] Editing Working Rule through API (params: question_type, question_text)
 
+### App Changes
+* In new branch `integrated_<stream_name>_DDMmm_serial`, Copy data folder contents from `<stream_name>_DDMmm_serial` folder
 ### Testing changes
+* Generate apk using this [link](https://github.com/Shaunakdas/doc_genius_native/wiki/Production-Release-Commands)
 * Check in app, edited working rule should be visible
 ### Merging back to original branch
 * Merge `same_unity_edit_DDMmm_serial` back to [Screenplay] and delete the branch
 * Merge `seed_edit_WR_DDMmm_serial` back to [Backend] and delete the branch
+* Merge `<stream_name>_DDMmm_serial` back to [Unity] and delete the branch
+* Merge `integrated_<stream_name>_DDMmm_serial` back to [App] and delete the branch
 
 
 [Backend]: <https://github.com/Shaunakdas/doc_genius_manager>
