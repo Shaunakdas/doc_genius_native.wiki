@@ -78,14 +78,16 @@
 * [Screenplay] has a separate branch with master and screenplay_new : `edit_unity_edit_DDMmm_serial`
 ### Unity Changes:
 * [Unity] has a separate branch with master and changes: `<stream_name>_DDMmm_serial`
+* Export android folder inside `<stream_name>_DDMmm_serial` folder. 
 ### Testing changes
-* Check in Unity Editor, new working rule should be working.
+* Check in Unity Editor, the new working rule should be working.
 ### Excel Changes
-* Editing a row in Excel with adding `.[+1]` at the end of name
+* Editing a row in Excel with adding `.[+1]` at the end of the name
 * In a separate branch of [Backend] `seed_edit_WR_DDMmm_serial`, Copying excel to db folder
 ### Prod Db Changes
 * [TODO] Editing Working Rule through API (params: question_type, question_text)
-
+### App Changes
+* In new branch `integrated_<stream_name>_DDMmm_serial`, Copy data folder contents from `<stream_name>_DDMmm_serial` folder
 ### Testing changes
 * Check in app, edited working rule should be visible
 ### Merging back to original branch
