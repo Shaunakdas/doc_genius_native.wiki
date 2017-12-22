@@ -75,10 +75,12 @@
   ..
 }
 ```
-### Testing changes
-* Check in app, new working rule should be visible
 ### App Changes
 * In new branch `integrated_<stream_name>_DDMmm_serial`, Copy data folder contents from `<stream_name>_DDMmm_serial` folder
+### Testing changes
+* Generate apk using this [link](https://github.com/Shaunakdas/doc_genius_native/wiki/Production-Release-Commands)
+* Check in app, edited working rule should be visible
+
 ### Merging back to original branch
 * Merge `edit_unity_new_DDMmm_serial` back to [Screenplay] and delete the branch
 * Merge `seed_add_WR_DDMmm_serial` back to [Backend] and delete the branch
