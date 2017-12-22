@@ -11,7 +11,7 @@
 * screenplay_new runs successfully in Unity Editor with correct score
 * [Screenplay] has a separate branch with master and screenplay_new
 ### Excel Changes
-* Adding a row in Excel with adding **.[+1]** at the end of name
+* Adding a row in Excel with adding `.[+1]` at the end of name
 * In a separate branch of [Backend], Copying excel to db folder
 ### Prod Db Changes
 * [TODO] Adding Working Rule through API (params: question_type, question_text)
