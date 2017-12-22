@@ -9,10 +9,10 @@
 ## Without Unity script change
 ### Prerequisites:
 * screenplay_new runs successfully in Unity Editor with correct score
-* [Screenplay] has a separate branch with master and screenplay_new
+* [Screenplay] has a separate branch with master and screenplay_new : `same_unity_new_DDMmm_serial`
 ### Excel Changes
 * Adding a row in Excel with adding `.[+1]` at the end of name
-* In a separate branch of [Backend], Copying excel to db folder
+* In a separate branch of [Backend] `seed_add_WR_DDMmm_serial`, Copying excel to db folder
 ### Prod Db Changes
 * [TODO] Adding Working Rule through API (params: question_type, question_text)
 >> Rails will check question_type, sub_topic, and so on to check if that node exists. At first node that exists, it will create all the sub_nodes based on the API params
@@ -31,6 +31,11 @@
   ..
 }
 ```
+### Testing changes
+* Check in app, new working rule should be visible
+### Merging back to original branch
+* Merge `same_unity_new_DDMmm_serial` back to [Screenplay] and delete the branch
+* Merge `seed_add_WR_DDMmm_serial` back to [Backend] and delete the branch
 
 ## With Unity Script change
 # Editing Screenplay
