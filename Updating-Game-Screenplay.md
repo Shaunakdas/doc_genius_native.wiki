@@ -5,10 +5,14 @@
 * [App](https://github.com/Shaunakdas/doc_genius_native)
 
 # Adding Screenplay
+* New Screenplay: screenplay_new
 ## Without Unity script change
 ### Prerequisites:
-* Screenplay runs successfully in Unity Editor with correct score
-* [Screenplay] has a separate branch 
+* screenplay_new runs successfully in Unity Editor with correct score
+* [Screenplay] has a separate branch with master and screenplay_new
+
+* Adding a row in Excel with adding **.[+1]** at the end of name
+* In a separate branch of [Backend], Copying excel to db folder
 
 ## With Unity Script change
 # Editing Screenplay
