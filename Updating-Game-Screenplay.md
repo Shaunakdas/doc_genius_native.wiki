@@ -5,10 +5,10 @@
 * [App](https://github.com/Shaunakdas/doc_genius_native)
 
 # Approaches
-* [Adding screenplay without unity script change]()
-* [Adding screenplay with unity script change]()
-* [Editing screenplay without unity script change]()
-* [Editing screenplay with unity script change]()
+* [Adding screenplay without unity script change](https://github.com/Shaunakdas/doc_genius_native/wiki/Updating-Game-Screenplay#without-unity-script-change)
+* [Adding screenplay with unity script change](https://github.com/Shaunakdas/doc_genius_native/wiki/Updating-Game-Screenplay#with-unity-script-change)
+* [Editing screenplay without unity script change](https://github.com/Shaunakdas/doc_genius_native/wiki/Updating-Game-Screenplay#without-unity-script-change-1)
+* [Editing screenplay with unity script change](https://github.com/Shaunakdas/doc_genius_native/wiki/Updating-Game-Screenplay#with-unity-script-change-1)
 ***
 ***
 
