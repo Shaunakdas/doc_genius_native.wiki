@@ -92,9 +92,12 @@
 * Merge `same_unity_edit_DDMmm_serial` back to [Screenplay] and delete the branch
 * Merge `seed_edit_WR_DDMmm_serial` back to [Backend] and delete the branch
 ## With Unity Script change
-### Prerequisites:
-* screenplay_edited runs successfully in Unity Editor with correct score
-* [Screenplay] has a separate branch with master and screenplay_edited : `same_unity_edit_DDMmm_serial`
+### Screenplay Changes:
+* [Screenplay] has a separate branch with master and screenplay_new : `edit_unity_edit_DDMmm_serial`
+### Unity Changes:
+* [Unity] has a separate branch with master and changes: `<stream_name>_DDMmm_serial`
+### Testing changes
+* Check in Unity Editor, new working rule should be working.
 ### Excel Changes
 * Editing a row in Excel with adding `.[+1]` at the end of name
 * In a separate branch of [Backend] `seed_edit_WR_DDMmm_serial`, Copying excel to db folder
