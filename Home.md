@@ -17,4 +17,4 @@ Final Android App React Native Development, Integration with Unity, Deployment t
 
 ## Screenplay changes
 * [Adding/Editing Single Screenplay](https://github.com/Shaunakdas/doc_genius_native/wiki/Updating-Game-Screenplay)
-* [Adding/Editing Bulk Screenplay]()
+* [Adding/Editing Bulk Screenplay](https://github.com/Shaunakdas/doc_genius_native/wiki/Updating-Bulk-Game-Screenplay)
