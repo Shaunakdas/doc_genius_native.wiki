@@ -14,3 +14,7 @@ Final Android App React Native Development, Integration with Unity, Deployment t
 
 ## Deployment Instructions
 * [Production Release Commands](https://github.com/Shaunakdas/doc_genius_native/wiki/Production-Release-Commands)
+
+## Screenplay changes
+* Adding/Editing Single Screenplay
+* Adding/Editing Bulk Screenplay
