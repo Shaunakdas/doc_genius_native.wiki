@@ -26,3 +26,9 @@ rake db:reset -e production
 * Merge `seed_add_WR_Mmm_serial` back to [Backend] and delete the branch
 * Merge `<stream_name>_Mmm_serial` back to [Unity] and delete the branch
 * Merge `integrated_<stream_name>_Mmm_serial` back to [App] and delete the branch
+
+
+[Backend]: <https://github.com/Shaunakdas/doc_genius_manager>
+[Screenplay]: <https://github.com/Shaunakdas/web_ui_math>
+[Unity]: <https://github.com/Shaunakdas/UnityMathWorkingRules>
+[App]: <https://github.com/Shaunakdas/doc_genius_native>
