@@ -17,4 +17,6 @@ it('renders correctly', () => {
   expect(tree).toMatchSnapshot();
 });
 ```
-### 
+### Workarounds on issues
+* [Native Base import issue](https://github.com/GeekyAnts/NativeBase/issues/977)
+* [BLOB URI issue in jest node_module folder](https://github.com/facebook/react-native/issues/15810#issuecomment-329838948)
