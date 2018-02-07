@@ -13,7 +13,7 @@
 ### Prod Db Changes
 * [TODO] Based on the new excel file, run rake db:reset.
 ```
-RAILS_ENV=production rake db:reset
+RAILS_ENV=staging rake db:reset
 ```
 ### App Changes
 * In new branch `integrated_<stream_name>_Mmm_serial`, Copy data folder contents from `<stream_name>_Mmm_serial` folder
